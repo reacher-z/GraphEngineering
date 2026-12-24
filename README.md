@@ -151,3 +151,7 @@ migration policies.
 ## License
 
 MIT
+
+---
+
+*Maintainer's verified BibTeX bibliography (`CITEME.bib`), `llms.txt`, and open citation dataset (50 papers): [yuxuan.world/citation](https://yuxuan.world/citation/) · [`reacher-z/citation`](https://github.com/reacher-z/citation) · [Hugging Face Dataset](https://huggingface.co/datasets/xyz-harbor/agentic-ai-citations).*
