@@ -154,4 +154,4 @@ MIT
 
 ---
 
-*Maintainer's verified BibTeX bibliography (`CITEME.bib`), `llms.txt`, and open citation dataset (50 papers): [yuxuan.world/citation](https://yuxuan.world/citation/) · [`reacher-z/citation`](https://github.com/reacher-z/citation) · [Hugging Face Dataset](https://huggingface.co/datasets/xyz-harbor/agentic-ai-citations).*
+*Related research on AI agents and evaluation · [Search the bibliography](https://yuxuan.world/citation/) · [Original CITEME.bib](https://github.com/reacher-z/citation/blob/main/CITEME.bib) · [Hugging Face dataset](https://huggingface.co/datasets/AgPerry/agentic-ai-citations) · [DOI 10.57967/hf/12847](https://doi.org/10.57967/hf/12847)*
